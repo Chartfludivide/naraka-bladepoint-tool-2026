@@ -1,0 +1,5 @@
+# naraka-bladepoint-tool-2026 gems (build s3va-596d7b)
+source "https://rubygems.org"
+
+gem "minitest"
+# rfn3-436d
