@@ -1,0 +1,4 @@
+# runtime pins for naraka-bladepoint-tool-2026 (s3va-596d7b)
+click>=8,<9
+rich
+# rwbk-06fa
