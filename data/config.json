@@ -1,0 +1,16 @@
+{
+  "build": "s3va-596d7b",
+  "stack": [
+    "python",
+    "typescript",
+    "go",
+    "ruby"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 439,
+  "rev": "r29h-728a"
+}
