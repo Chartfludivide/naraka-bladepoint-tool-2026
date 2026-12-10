@@ -1,0 +1,6 @@
+# s3va-596d7b
+.DS_Store
+*.log
+__pycache__/
+Thumbs.db
+# m2pe-dc7c
